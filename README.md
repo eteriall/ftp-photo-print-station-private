@@ -1,6 +1,6 @@
 # SELPHY Gallery
 
-A macOS Tkinter gallery for JPEGs received over FTP. Photos persist in ~/Library/Application Support/SELPHY Gallery/Photos. Only the Print selected button submits jobs to a configured SELPHY queue.
+A macOS Tkinter gallery for JPEGs received over FTP. Photos persist in ~/Library/Application Support/SELPHY Gallery/Photos. Auto-print starts off. Enable the switch to submit each newly received photo immediately to the selected SELPHY queue. Earlier photos can be printed using Print selected.
 
 Use Python 3.12 with Tk, create a virtual environment, install requirements.txt, then run python gallery.py. Add the Wi-Fi SELPHY in macOS Printers & Scanners. The app periodically probes configured SELPHY printers and shows live FTP login status.
 
