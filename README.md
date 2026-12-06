@@ -52,3 +52,7 @@ The app keeps photos under `~/Library/Application Support/SELPHY Gallery/`. Open
 | `Framed/` | Framed outputs and saved crops used for printing. |
 
 The six bundled frame templates live in `assets/frames/` in this repository.
+
+## License
+
+The application code is licensed under the [MIT License](LICENSE). Third-party artwork and trademarks retain their respective owners’ rights.
