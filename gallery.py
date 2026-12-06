@@ -151,7 +151,7 @@ class Gallery:
             host = wifi_address()
             secret = DATA / "ftp-password"
             if not secret.exists():
-                with secret.open("x", opener=lambda p, f: os.open(p, f, 0o600)) as f:
+                with open(secret, "x", opener=lambda p, f: os.open(p, f, 0o600)) as f:
                     f.write(secrets.token_hex(5))
             password = secret.read_text().strip()
             self.server = start_receiver(host, password, self.events)
