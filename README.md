@@ -12,13 +12,13 @@ Send a photo from camera playback to a Mac, adjust its frame, and print it at th
 
 Connect the Mac, camera and printer to the same trusted Wi-Fi network. In **System Settings → Printers & Scanners**, add the SELPHY printer so the app can find its macOS print queue.
 
-From the project directory, use Python 3.12 with Tk installed. Run these commands in Terminal.
+With Python 3.12 and Tk installed, start the gallery from the project directory:
 
 ```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python gallery.py
+./run_local.sh
 ```
+
+The launcher creates or reuses `.venv`, installs the requirements, and opens the app in the background. Run `./run_local.sh stop` from the same checkout to stop it. Startup logs are in `.venv/gallery.log`.
 
 The window is titled **SELPHY Gallery**. Its **Camera** panel displays the Mac’s FTP address and login details. If macOS asks whether Python can accept incoming connections, allow it so the camera can reach the receiver.
 
